@@ -1,0 +1,10 @@
+# secrets
+.env
+# local Python install
+.venv/
+__pycache__/
+*.pyc
+# real people's voice recordings and generated audio - keep private
+*.aac
+clips/
+output/
